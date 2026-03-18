@@ -9,7 +9,7 @@ Docker y la imagen de docker postGresql, aunque con el docker compouse esta se i
 Configuración inicial
 Clona el repositorio y entra a la carpeta:
 
-git clone https://github.com/tu-usuario/workshop-orders-api
+git clone https://github.com/AlejoMorales99/workshop-orders-api
 workshop-orders-api
 
 Instala las dependencias:
