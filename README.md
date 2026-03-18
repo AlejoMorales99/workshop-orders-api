@@ -4,7 +4,7 @@ Requisitos previos
 Hola, espero que se encuentren muy bien, Antes de correr el proyecto necesitas tener instalado:
 
 Node.js v18 o superior
-Docker y la imagen de docker postGresql, aunque con el docker compouse esta se instalara sola
+Docker y la imagen de docker postGresql, aunque con el docker compose esta se instalara sola
 
 Configuración inicial
 Clona el repositorio y entra a la carpeta:
